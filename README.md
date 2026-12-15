@@ -1,3 +1,13 @@
+# 🛡️ GuardAI — Mentor de Cibersegurança
+
+Projeto final do Bootcamp Santander/DIO, desenvolvido a partir do DIO Agent.
+
+O GuardAI é um agente de IA personalizado para orientar análises defensivas de vulnerabilidades, considerando contexto, evidências, impacto, probabilidade, criticidade e medidas de mitigação.
+
+**Melhoria desenvolvida:** uma skill própria de análise de vulnerabilidades, com respostas estruturadas e aplicação em cenários de AppSec e gestão de acessos privilegiados (PAM).
+
+O agente foi testado no Hermes com exemplos de SQL Injection e riscos relacionados a PAM.
+
 # 🤖 DIO Agent
 
 > Seu mentor com Inteligência Artificial para aprender mais e melhor na [DIO](https://dio.me).
